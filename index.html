@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Creative Skills — We build better future together. Explore our concerns, watch our story and join our community for free."
+    />
+    <title>Creative Skills</title>
+    <!-- ===== FontAwosome CSS Link ===== -->
+    <link rel="stylesheet" href="./css/all.min.css" />
+
+    <!-- ===== Google Fonts CSS Link ===== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+      rel="stylesheet"
+    />
+    <!-- ===== Custom CSS Link ===== -->
+
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- ==================== Header ==================== -->
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a
+          class="site-header__brand"
+          href="#home"
+          aria-label="Creative Skills — home"
+        >
+          <img
+            src="./images/nav_logo.png"
+            width="173"
+            height="60"
+            alt="Creative Skills"
+          />
+        </a>
+
+        <nav
+          class="site-nav"
+          id="primary-navigation"
+          aria-label="Primary navigation"
+        >
+          <ul class="site-nav__list">
+            <li><a class="site-nav__link" href="#home">Home</a></li>
+            <li><a class="site-nav__link" href="#about">About</a></li>
+            <li><a class="site-nav__link" href="#concerns">Our Concern</a></li>
+            <li><a class="site-nav__link" href="#contact">Contact</a></li>
+          </ul>
+          <a class="btn btn--primary site-nav__cta" href="#join">Join us</a>
+        </nav>
+
+        <a class="btn btn--primary header__cta" href="#join">Join us</a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+        >
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- ==================== Hero ==================== -->
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="container hero__container">
+          <div class="hero__copy">
+            <h1 class="hero__title" id="hero-title">
+              We Build<br />Better Future<br />Together
+            </h1>
+            <p class="hero__text">
+              There are many variations of passages of Lorem Ipsum available,
+              but themajority have suffered alteration in some form, by injected
+              humour, or randomised words which don't look.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary hero__explore" href="#about"
+                >Explore</a
+              >
+              <button
+                class="play play--hero"
+                type="button"
+                aria-label="Play introduction video"
+              >
+                <span class="play__icon" aria-hidden="true"></span>
+              </button>
+            </div>
+          </div>
+
+          <img
+            class="hero__zigzag"
+            src="./images/hero_bottom_vactor.png"
+            width="99"
+            height="47"
+            alt=""
+            aria-hidden="true"
+          />
+        </div>
+
+        <div class="hero__art-wrap" aria-hidden="true">
+          <div class="hero__art">
+            <span class="hero__circle"></span>
+
+            <!-- Decorative white fan lines clipped inside the pale circle -->
+            <svg
+              class="hero__fan"
+              viewBox="0 0 1600 770"
+              width="1600"
+              height="770"
+              focusable="false"
+            >
+              <defs>
+                <clipPath id="hero-fan-clip">
+                  <circle cx="1160" cy="231" r="173" />
+                </clipPath>
+              </defs>
+              <g
+                clip-path="url(#hero-fan-clip)"
+                fill="none"
+                stroke="#ffffff"
+                stroke-width="1"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                opacity="0.55"
+              >
+                <path
+                  d="M1333.4 20.0L1306.9 42.7L1285.4 65.2L1269.0 88.7L1257.5 113.3L1254.5 122.3L1251.9 133.0L1249.8 145.6L1248.8 158.9L1248.8 172.0L1249.6 185.0L1251.0 197.0L1253.0 208.8L1255.2 220.3L1257.4 230.5L1259.3 239.4L1261.7 250.6L1263.5 259.5L1266.1 276.1L1267.0 291.5L1263.5 312.6L1257.4 324.5L1248.1 334.6L1235.5 343.1L1215.2 351.2L1194.8 353.8L1174.3 351.8L1153.8 346.3L1144.9 343.0L1135.8 339.3L1127.3 335.3L1117.9 330.8L1108.7 326.1L1099.3 321.1L1068.2 304.9L1042.7 293.6L1017.7 286.5L993.3 285.3L975.6 289.4L959.1 298.0L943.6 311.3L929.0 329.3"
+                />
+                <path
+                  d="M1333.4 38.5L1311.6 57.8L1293.5 76.4L1278.9 95.4L1268.0 114.8L1263.9 124.3L1260.4 134.9L1257.7 146.2L1256.0 158.0L1255.3 170.5L1255.5 182.8L1256.4 194.8L1257.7 205.6L1259.2 216.2L1260.8 226.2L1262.4 236.0L1263.7 245.9L1264.8 257.1L1265.0 268.0L1262.4 287.2L1256.5 301.7L1246.4 315.5L1231.1 328.4L1212.9 338.7L1194.8 344.8L1176.8 347.4L1158.8 346.9L1148.4 345.5L1139.3 343.6L1130.3 341.3L1120.0 338.2L1111.3 335.2L1100.8 331.2L1091.3 327.4L1082.7 323.9L1039.0 306.9L1000.7 298.9L963.9 305.1L929.0 332.3"
+                />
+                <path
+                  d="M1333.4 57.3L1314.8 74.2L1299.6 89.5L1287.5 104.3L1278.1 118.5L1272.7 128.8L1268.9 137.8L1265.6 147.7L1263.2 158.3L1261.7 169.2L1261.0 180.6L1261.2 191.6L1261.7 202.2L1262.5 212.1L1263.3 221.5L1263.9 235.4L1263.7 245.9L1262.7 255.3L1258.6 271.5L1251.8 285.5L1241.4 299.5L1226.6 313.7L1208.9 326.4L1190.5 335.6L1171.2 341.6L1150.9 344.3L1139.8 344.4L1130.4 343.8L1119.9 342.5L1109.5 340.7L1100.7 338.8L1090.2 336.1L1075.8 332.1L1061.6 327.7L1026.7 317.8L992.7 312.8L960.1 317.6L929.0 337.0"
+                />
+                <path
+                  d="M1333.4 76.2L1318.8 89.7L1306.4 101.6L1296.1 112.9L1287.8 123.7L1282.2 132.0L1276.9 141.5L1273.3 149.8L1270.1 158.8L1267.8 168.4L1266.3 177.9L1265.4 187.6L1265.0 198.8L1264.6 209.1L1264.0 219.6L1262.8 229.6L1260.8 239.1L1254.5 256.5L1247.0 269.8L1236.4 283.9L1222.1 299.0L1203.8 314.6L1184.9 326.9L1165.3 336.0L1144.9 342.0L1135.4 343.6L1125.8 344.6L1115.8 345.0L1106.8 344.9L1097.5 344.3L1087.4 343.3L1074.4 341.4L1064.2 339.5L1054.0 337.5L1044.0 335.4L1013.0 329.4L983.5 326.6L955.6 330.2L929.0 343.2"
+                />
+                <path
+                  d="M1333.4 94.9L1322.3 105.0L1312.5 113.8L1304.1 122.1L1296.9 129.8L1289.7 138.5L1284.2 146.2L1279.0 154.8L1274.5 164.6L1271.1 175.1L1268.9 183.9L1266.7 194.8L1264.8 203.9L1262.2 213.7L1258.8 223.4L1250.2 241.1L1242.1 254.0L1231.3 268.3L1217.6 284.2L1197.5 304.0L1177.8 319.5L1158.3 331.2L1139.2 339.6L1129.1 342.9L1119.0 345.5L1109.9 347.2L1100.2 348.5L1090.9 349.2L1079.4 349.5L1065.5 349.1L1051.9 348.1L1038.5 346.6L1025.3 345.0L999.5 342.0L974.9 340.9L951.4 343.5L929.0 351.5"
+                />
+                <path
+                  d="M1333.4 113.1L1325.4 120.1L1318.1 126.0L1305.8 136.5L1298.4 143.3L1291.2 150.4L1284.4 158.2L1278.4 166.3L1273.0 175.5L1268.9 183.9L1264.7 192.7L1260.2 201.8L1255.6 210.2L1246.2 225.3L1237.5 238.0L1226.5 252.7L1213.1 269.5L1193.9 291.1L1174.3 309.6L1154.2 324.9L1133.6 337.2L1125.2 341.3L1116.0 345.2L1107.0 348.4L1097.4 351.2L1088.5 353.4L1079.2 355.1L1056.4 357.5L1039.1 357.8L1022.2 357.4L1005.5 356.5L985.2 355.4L965.6 355.3L946.9 357.0L929.0 361.4"
+                />
+                <path
+                  d="M1333.4 129.9L1323.1 137.3L1314.2 143.2L1306.5 148.1L1298.7 153.2L1290.6 158.3L1280.4 165.3L1272.9 171.6L1266.2 178.6L1260.4 185.6L1254.4 193.3L1246.7 203.4L1238.2 214.9L1227.8 228.9L1221.9 236.9L1215.6 245.5L1208.6 254.8L1188.9 279.4L1169.0 300.9L1148.8 319.3L1128.2 334.7L1119.7 340.1L1111.4 344.8L1102.9 349.2L1092.3 353.9L1083.9 357.2L1074.0 360.4L1046.4 366.6L1024.7 368.9L1003.9 369.6L984.1 369.6L969.7 369.5L955.6 369.8L942.1 370.8L929.0 372.7"
+                />
+                <path
+                  d="M1333.4 144.3L1324.9 148.7L1316.1 152.2L1306.7 155.2L1296.3 157.6L1287.2 159.3L1277.2 161.6L1268.4 165.2L1260.2 170.8L1253.3 176.8L1239.4 192.0L1229.1 205.1L1217.4 221.0L1204.1 240.1L1183.0 269.1L1162.4 293.9L1142.4 314.8L1122.8 332.1L1115.5 337.9L1108.0 343.4L1099.4 349.1L1091.6 353.9L1081.7 359.3L1072.4 363.9L1063.5 367.7L1035.9 376.6L1009.6 381.3L984.6 383.3L960.9 384.0L944.6 384.3L929.0 385.2"
+                />
+                <path
+                  d="M1333.4 155.0L1323.8 156.8L1313.3 157.1L1303.2 156.1L1292.6 154.3L1282.2 152.7L1272.1 152.7L1261.4 155.6L1252.0 161.0L1237.9 173.5L1226.7 186.5L1214.0 203.6L1199.6 225.4L1179.2 256.1L1158.7 283.7L1138.1 308.1L1117.4 329.5L1110.2 336.2L1102.5 342.9L1095.1 348.9L1087.1 355.0L1079.1 360.7L1068.7 367.3L1058.3 373.3L1019.8 389.2L989.7 395.7L961.6 398.2L935.2 398.6L929.0 398.7"
+                />
+                <path
+                  d="M1331.0 160.6L1320.6 158.2L1311.6 155.0L1302.2 150.9L1291.7 146.3L1283.1 143.1L1274.2 141.1L1265.0 140.9L1255.8 142.9L1236.5 155.1L1223.5 168.7L1209.7 187.1L1195.0 210.6L1173.3 245.7L1152.3 276.6L1131.9 303.5L1112.0 326.7L1104.8 334.5L1098.3 341.1L1091.7 347.5L1090.6 348.6"
+                />
+              </g>
+            </svg>
+
+            <!-- Decorative orange arcs -->
+            <svg
+              class="hero__arcs"
+              viewBox="0 0 1600 770"
+              width="1600"
+              height="770"
+              focusable="false"
+            >
+              <g fill="none" stroke="#F9A51B" stroke-width="5">
+                <path
+                  d="M1600 770C1600 645.348 1553.27 525.802 1470.1 437.66C1386.93 349.518 1274.12 300 1156.5 300C1038.88 300 926.071 349.518 842.898 437.66C759.726 525.802 713 645.348 713 770"
+                />
+                <path
+                  d="M1721 770C1721 645.348 1674.27 525.802 1591.1 437.66C1507.93 349.518 1395.12 300 1277.5 300C1159.88 300 1047.07 349.518 963.898 437.66C880.726 525.802 834 645.348 834 770"
+                />
+              </g>
+            </svg>
+
+            <img
+              class="hero__sparkle"
+              src="./images/hero_imgTop_Vector.png"
+              width="55"
+              height="56"
+              alt=""
+            />
+            <img
+              class="hero__woman"
+              src="./images/hero_rightImg.png"
+              width="956"
+              height="670"
+              alt=""
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== About ==================== -->
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="container">
+          <div class="about__grid">
+            <div class="about__media">
+              <img
+                class="about__dots"
+                src="./images/aboutUs_vector.png"
+                width="136"
+                height="144"
+                alt=""
+                aria-hidden="true"
+              />
+              <img
+                class="about__img"
+                src="./images/aboutMain_img.png"
+                width="579"
+                height="579"
+                alt="Three students smiling while working together on a laptop"
+              />
+
+              <div class="about__float-card">
+                <img
+                  class="about__avatars"
+                  src="./images/aboutFlotingImgall.png"
+                  width="125"
+                  height="53"
+                  alt="Students community avatars with a 10+ badge"
+                />
+                <p class="about__float-number">50k+</p>
+                <p class="about__float-label">Students</p>
+              </div>
+            </div>
+
+            <div class="about__content">
+              <p class="about__eyebrow">About Us</p>
+              <h2 class="about__title" id="about-title">
+                We are the best and most trusted institute in bangladesh
+              </h2>
+              <p class="about__text about__text--first">
+                There are many variations of passages of Lorem Ipsum available,
+                but themajority have suffered alteration in some form, by
+                injected humour, or randomised words which don't look.
+              </p>
+              <p class="about__text about__text--second">
+                There are many variations of passages of Lorem Ipsum available,
+                but themajority have suffered alteration in some form.
+              </p>
+
+              <ul class="about__checks">
+                <li class="check">
+                  <span class="check__box" aria-hidden="true">
+                    <svg
+                      viewBox="0 0 30 30"
+                      width="30"
+                      height="30"
+                      focusable="false"
+                    >
+                      <path d="M8 16.1 12 20.1 22 10.1" />
+                    </svg>
+                  </span>
+                  <p class="check__text">
+                    There are many variations of passages of Lorem Ipsum
+                    available<br />, but themajority have suffered .
+                  </p>
+                </li>
+                <li class="check">
+                  <span class="check__box" aria-hidden="true">
+                    <svg
+                      viewBox="0 0 30 30"
+                      width="30"
+                      height="30"
+                      focusable="false"
+                    >
+                      <path d="M8 16.1 12 20.1 22 10.1" />
+                    </svg>
+                  </span>
+                  <p class="check__text">
+                    There are many variations of passages of Lorem Ipsum
+                    available<br />, but themajority have suffered .
+                  </p>
+                </li>
+                <li class="check">
+                  <span class="check__box" aria-hidden="true">
+                    <svg
+                      viewBox="0 0 30 30"
+                      width="30"
+                      height="30"
+                      focusable="false"
+                    >
+                      <path d="M8 16.1 12 20.1 22 10.1" />
+                    </svg>
+                  </span>
+                  <p class="check__text">
+                    There are many variations of passages of Lorem Ipsum
+                    available<br />, but themajority have suffered .
+                  </p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== Stats ==================== -->
+      <section class="stats" aria-label="Creative Skills in numbers">
+        <div class="container">
+          <div class="stats__bar">
+            <div class="stat">
+              <div class="stat__inner">
+                <span class="stat__number">40K+</span>
+                <span class="stat__label">Succeed Projects</span>
+              </div>
+            </div>
+            <div class="stat">
+              <div class="stat__inner">
+                <span class="stat__number">399+</span>
+                <span class="stat__label">Happy Clients</span>
+              </div>
+            </div>
+            <div class="stat">
+              <div class="stat__inner">
+                <span class="stat__number">13+</span>
+                <span class="stat__label">Year Experience</span>
+              </div>
+            </div>
+            <div class="stat">
+              <div class="stat__inner">
+                <span class="stat__number">50k+</span>
+                <span class="stat__label">Students</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== Our Awesome Concern ==================== -->
+      <section class="concern" id="concerns" aria-labelledby="concern-title">
+        <div class="container">
+          <div class="concern__head">
+            <h2 class="concern__title" id="concern-title">
+              Our Awesome Concern
+            </h2>
+            <p class="concern__intro">
+              There are many variations of passages of Lorem Ipsum available,
+              but themajority have suffered alteration in some form, by injected
+              humour, or randomised words which don't look.
+            </p>
+          </div>
+
+          <div class="concern__grid">
+            <!-- Card 1 -->
+            <article class="card">
+              <div class="card__logo card__logo--it">
+                <img
+                  src="./images/creativeit_logo.png"
+                  width="187"
+                  height="56"
+                  alt="Creative IT Institute logo"
+                />
+              </div>
+              <h3 class="card__title">Creative IT Institute</h3>
+              <p class="card__text">
+                Contrary to popular belief, Lorem Ipsum is not simply random
+                text. It has roots in a piece of classical Latin literature from
+                45 BC, making it over 2000 years old. Richard McClintock, a
+                Latin professor.
+              </p>
+              <a class="btn btn--primary card__btn" href="#join">More</a>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="card">
+              <div class="card__logo card__logo--junior">
+                <img
+                  src="./images/creative_junior_logo.png"
+                  width="197"
+                  height="84"
+                  alt="Creative Juniors logo"
+                />
+              </div>
+              <h3 class="card__title">Crative Junios</h3>
+              <p class="card__text">
+                Contrary to popular belief, Lorem Ipsum is not simply random
+                text. It has roots in a piece of classical Latin literature from
+                45 BC, making it over 2000 years old. Richard McClintock, a
+                Latin professor.
+              </p>
+              <a class="btn btn--outline card__btn" href="#join">More</a>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="card">
+              <div class="card__logo card__logo--bright">
+                <img
+                  src="./images/brightskills_logo.png"
+                  width="205"
+                  height="39"
+                  alt="Brightskills logo"
+                />
+              </div>
+              <h3 class="card__title">Brightskills</h3>
+              <p class="card__text">
+                Contrary to popular belief, Lorem Ipsum is not simply random
+                text. It has roots in a piece of classical Latin literature from
+                45 BC, making it over 2000 years old. Richard McClintock, a
+                Latin professor.
+              </p>
+              <a class="btn btn--outline card__btn" href="#join">More</a>
+            </article>
+
+            <!-- Card 4 -->
+            <article class="card">
+              <div class="card__logo card__logo--edumass">
+                <img
+                  src="./images/EDUMASS_logo.png"
+                  width="186"
+                  height="71"
+                  alt="Edumass — Bright Future logo"
+                />
+              </div>
+              <h3 class="card__title">Edumass</h3>
+              <p class="card__text">
+                Contrary to popular belief, Lorem Ipsum is not simply random
+                text. It has roots in a piece of classical Latin literature from
+                45 BC, making it over 2000 years old. Richard McClintock, a
+                Latin professor.
+              </p>
+              <a class="btn btn--outline card__btn" href="#join">More</a>
+            </article>
+
+            <!-- Card 5 -->
+            <article class="card">
+              <div class="card__logo card__logo--school">
+                <img
+                  src="./images/creative_school_logo.png"
+                  width="170"
+                  height="74"
+                  alt="Creative School logo"
+                />
+              </div>
+              <h3 class="card__title">Brightskills</h3>
+              <p class="card__text">
+                Contrary to popular belief, Lorem Ipsum is not simply random
+                text. It has roots in a piece of classical Latin literature from
+                45 BC, making it over 2000 years old. Richard McClintock, a
+                Latin professor.
+              </p>
+              <a class="btn btn--outline card__btn" href="#join">More</a>
+            </article>
+
+            <!-- Card 6 -->
+            <article class="card">
+              <div class="card__logo card__logo--junior">
+                <img
+                  src="./images/creative_junior_logo.png"
+                  width="197"
+                  height="84"
+                  alt="Creative Juniors logo"
+                />
+              </div>
+              <h3 class="card__title">Crative Junios</h3>
+              <p class="card__text">
+                Contrary to popular belief, Lorem Ipsum is not simply random
+                text. It has roots in a piece of classical Latin literature from
+                45 BC, making it over 2000 years old. Richard McClintock, a
+                Latin professor.
+              </p>
+              <a class="btn btn--outline card__btn" href="#join">More</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== Video ==================== -->
+      <section class="video" id="video" aria-label="Our story in video">
+        <div class="container video__area">
+          <button
+            class="video__arrow video__arrow--prev"
+            type="button"
+            aria-label="Previous video"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path d="M21 12H4m6-6-6 6 6 6" />
+            </svg>
+          </button>
+
+          <div class="video__stage">
+            <img
+              class="video__sparkle"
+              src="./images/videoLeftTop_vector.png"
+              width="55"
+              height="56"
+              alt=""
+              aria-hidden="true"
+            />
+            <img
+              class="video__dots"
+              src="./images/videoBg_Vector.png"
+              width="136"
+              height="144"
+              alt=""
+              aria-hidden="true"
+            />
+
+            <div class="video__frame">
+              <img
+                class="video__thumb"
+                src="./images/aboutSection_videoThumbailImg.png"
+                width="882"
+                height="513"
+                alt="Smiling instructor in a yellow shirt during an online class"
+              />
+              <button
+                class="play play--video"
+                type="button"
+                aria-label="Play video"
+              >
+                <span class="play__icon" aria-hidden="true"></span>
+              </button>
+            </div>
+
+            <img
+              class="video__diamond"
+              src="./images/videoBottomRight_vector.png"
+              width="54"
+              height="54"
+              alt=""
+              aria-hidden="true"
+            />
+          </div>
+
+          <button
+            class="video__arrow video__arrow--next"
+            type="button"
+            aria-label="Next video"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path d="M3 12h17m-6-6 6 6-6 6" />
+            </svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- ==================== FAQ ==================== -->
+      <section class="faq" aria-labelledby="faq-title">
+        <div class="container">
+          <div class="faq__head">
+            <h2 class="faq__title" id="faq-title">
+              Questions? We've got you covered.
+            </h2>
+            <p class="faq__subtitle">
+              Contrary to popular belief, Lorem Ipsum is not simply random text.
+              It has roots in a piece of classical Latin literature from 45 BC,
+              making it over 2000 years old. Richard McClintock
+            </p>
+          </div>
+
+          <div class="faq__columns">
+            <div class="faq__column">
+              <details class="faq__item" name="faq" open>
+                <summary class="faq__summary">
+                  <span class="faq__question">How do I pay?</span>
+                  <span class="faq__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="faq__answer">
+                  <p>
+                    There are many variations of passages of Lorem Ipsum
+                    available, but the majority have suffered alteration in some
+                    form, by injected humour, or randomised words which don't
+                    look even slightly believable. If you are going to use a
+                    passage of Lorem Ipsum, you need to be sure there isn't
+                    anything embarrassing hidden in the middle of text.
+                  </p>
+                </div>
+              </details>
+
+              <details class="faq__item" name="faq">
+                <summary class="faq__summary">
+                  <span class="faq__question">Do you support faxing?</span>
+                  <span class="faq__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="faq__answer">
+                  <p>
+                    There are many variations of passages of Lorem Ipsum
+                    available, but the majority have suffered alteration in some
+                    form, by injected humour, or randomised words which don't
+                    look even slightly believable. If you are going to use a
+                    passage of Lorem Ipsum, you need to be sure there isn't
+                    anything embarrassing hidden in the middle of text.
+                  </p>
+                </div>
+              </details>
+
+              <details class="faq__item" name="faq">
+                <summary class="faq__summary">
+                  <span class="faq__question">Do you support faxing?</span>
+                  <span class="faq__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="faq__answer">
+                  <p>
+                    There are many variations of passages of Lorem Ipsum
+                    available, but the majority have suffered alteration in some
+                    form, by injected humour, or randomised words which don't
+                    look even slightly believable. If you are going to use a
+                    passage of Lorem Ipsum, you need to be sure there isn't
+                    anything embarrassing hidden in the middle of text.
+                  </p>
+                </div>
+              </details>
+            </div>
+
+            <div class="faq__column">
+              <details class="faq__item" name="faq">
+                <summary class="faq__summary">
+                  <span class="faq__question"
+                    >Am I signing up under a contract?</span
+                  >
+                  <span class="faq__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="faq__answer">
+                  <p>
+                    There are many variations of passages of Lorem Ipsum
+                    available, but the majority have suffered alteration in some
+                    form, by injected humour, or randomised words which don't
+                    look even slightly believable. If you are going to use a
+                    passage of Lorem Ipsum, you need to be sure there isn't
+                    anything embarrassing hidden in the middle of text.
+                  </p>
+                </div>
+              </details>
+
+              <details class="faq__item" name="faq">
+                <summary class="faq__summary">
+                  <span class="faq__question"
+                    >How much does a toll-free number cost?</span
+                  >
+                  <span class="faq__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="faq__answer">
+                  <p>
+                    There are many variations of passages of Lorem Ipsum
+                    available, but the majority have suffered alteration in some
+                    form, by injected humour, or randomised words which don't
+                    look even slightly believable. If you are going to use a
+                    passage of Lorem Ipsum, you need to be sure there isn't
+                    anything embarrassing hidden in the middle of text.
+                  </p>
+                </div>
+              </details>
+
+              <details class="faq__item" name="faq">
+                <summary class="faq__summary">
+                  <span class="faq__question"
+                    >Am I signing up under a contract?</span
+                  >
+                  <span class="faq__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="faq__answer">
+                  <p>
+                    There are many variations of passages of Lorem Ipsum
+                    available, but the majority have suffered alteration in some
+                    form, by injected humour, or randomised words which don't
+                    look even slightly believable. If you are going to use a
+                    passage of Lorem Ipsum, you need to be sure there isn't
+                    anything embarrassing hidden in the middle of text.
+                  </p>
+                </div>
+              </details>
+
+              <details class="faq__item" name="faq">
+                <summary class="faq__summary">
+                  <span class="faq__question"
+                    >Am I signing up under a contract?</span
+                  >
+                  <span class="faq__icon" aria-hidden="true"></span>
+                </summary>
+                <div class="faq__answer">
+                  <p>
+                    There are many variations of passages of Lorem Ipsum
+                    available, but the majority have suffered alteration in some
+                    form, by injected humour, or randomised words which don't
+                    look even slightly believable. If you are going to use a
+                    passage of Lorem Ipsum, you need to be sure there isn't
+                    anything embarrassing hidden in the middle of text.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== Join ==================== -->
+      <section class="join" id="join" aria-labelledby="join-title">
+        <div class="container">
+          <div class="join__inner">
+            <div class="join__card">
+              <h2 class="join__title" id="join-title">Join Now For Free</h2>
+
+              <form class="join__form" action="#join" method="get">
+                <div class="join__field-wrap">
+                  <label class="sr-only" for="join-name">Full Name</label>
+                  <input
+                    class="join__field"
+                    id="join-name"
+                    name="full_name"
+                    type="text"
+                    placeholder="Full Name"
+                    autocomplete="name"
+                    required
+                  />
+                </div>
+
+                <div class="join__field-wrap">
+                  <label class="sr-only" for="join-email">Your email</label>
+                  <input
+                    class="join__field"
+                    id="join-email"
+                    name="email"
+                    type="email"
+                    placeholder="Your email"
+                    autocomplete="email"
+                    required
+                  />
+                </div>
+
+                <div class="join__field-wrap join__select-wrap">
+                  <label class="sr-only" for="join-gender">Gender</label>
+                  <select
+                    class="join__field join__select"
+                    id="join-gender"
+                    name="gender"
+                    required
+                  >
+                    <option value="" disabled selected>Gender</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+
+                <div class="join__field-wrap">
+                  <label class="sr-only" for="join-name-confirm"
+                    >Full Name</label
+                  >
+                  <input
+                    class="join__field"
+                    id="join-name-confirm"
+                    name="full_name_confirm"
+                    type="text"
+                    placeholder="Full Name"
+                    autocomplete="off"
+                    required
+                  />
+                </div>
+
+                <button class="btn btn--primary join__submit" type="submit">
+                  Join us
+                </button>
+              </form>
+            </div>
+
+            <div class="join__disc" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== Footer ==================== -->
+    <footer class="site-footer" id="contact">
+      <div class="container">
+        <div class="site-footer__grid">
+          <div class="site-footer__brand">
+            <a
+              class="site-footer__logo"
+              href="#home"
+              aria-label="Creative Skills — home"
+            >
+              <svg
+                class="site-footer__mark"
+                width="35"
+                height="43"
+                viewBox="91 6104 34.81 43"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path
+                  d="M108.41 6138.77C98.8035 6138.77 91 6130.98 91 6121.39C91 6111.81 98.8035 6104 108.41 6104V6112.23C103.347 6112.23 99.237 6116.33 99.237 6121.39C99.237 6124.54 100.85 6127.33 103.295 6128.99C106.434 6131.12 108.428 6134.57 108.428 6138.36V6138.77H108.41Z"
+                  fill="#ED1C24"
+                />
+                <path
+                  d="M108.41 6147V6138.77C113.474 6138.77 117.584 6134.67 117.584 6129.61C117.584 6126.46 115.971 6123.67 113.526 6122.01C110.387 6119.88 108.393 6116.43 108.393 6112.64V6112.23C118 6112.23 125.803 6120.04 125.803 6129.61C125.821 6139.21 118.017 6147 108.41 6147Z"
+                  fill="#FAA61A"
+                />
+              </svg>
+              <span class="site-footer__wordmark">
+                <span>Creative</span>
+                <span>Skills</span>
+              </span>
+            </a>
+
+            <p class="site-footer__desc">
+              There are many variations of passages of Lorem Ipsum available,
+              but the majority have suffered alteration.
+            </p>
+
+            <div class="site-footer__socials">
+              <a
+                class="site-footer__social site-footer__social--facebook"
+                href="#contact"
+                aria-label="Facebook"
+              >
+                <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+              </a>
+              <a
+                class="site-footer__social site-footer__social--instagram"
+                href="#contact"
+                aria-label="Instagram"
+              >
+                <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+              </a>
+              <a
+                class="site-footer__social site-footer__social--twitter"
+                href="#contact"
+                aria-label="Twitter"
+              >
+                <i class="fa-brands fa-twitter" aria-hidden="true"></i>
+              </a>
+              <a
+                class="site-footer__social site-footer__social--pinterest"
+                href="#contact"
+                aria-label="Pinterest"
+              >
+                <i class="fa-brands fa-pinterest-p" aria-hidden="true"></i>
+              </a>
+              <img
+                class="site-footer__sparkle"
+                src="./images/hero_imgTop_Vector.png"
+                width="55"
+                height="56"
+                alt=""
+                aria-hidden="true"
+              />
+            </div>
+          </div>
+
+          <nav
+            class="site-footer__col site-footer__col--product"
+            aria-label="Product"
+          >
+            <h3 class="site-footer__heading">Product</h3>
+            <ul class="site-footer__links">
+              <li><a href="#about">What's New?</a></li>
+              <li><a href="#concerns">Commercial Phone Service</a></li>
+              <li><a href="#concerns">All Products</a></li>
+              <li><a href="#video">Call Management</a></li>
+              <li><a href="#concerns">Categories</a></li>
+            </ul>
+          </nav>
+
+          <nav class="site-footer__col" aria-label="Community">
+            <h3 class="site-footer__heading">Community</h3>
+            <ul class="site-footer__links">
+              <li><a href="#join">Support</a></li>
+              <li><a href="#join">Newsletter</a></li>
+              <li><a href="#about">New &amp; Media</a></li>
+              <li><a href="#concerns">Partners</a></li>
+              <li><a href="#concerns">Events</a></li>
+              <li><a href="#video">Webinars</a></li>
+            </ul>
+          </nav>
+
+          <nav class="site-footer__col" aria-label="Company">
+            <h3 class="site-footer__heading">Company</h3>
+            <ul class="site-footer__links">
+              <li><a href="#contact">Contact Us</a></li>
+              <li><a href="#about">Leadership</a></li>
+              <li><a href="#concerns">Cares</a></li>
+              <li><a href="#join">Careers</a></li>
+              <li><a href="#contact">System Status</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./js/script.js"></script>
+  </body>
+</html>
